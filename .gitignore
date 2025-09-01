@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.log
+
+# Virtual env
+venv/
+dvc_env/
+
+# Jupyter
+.ipynb_checkpoints
+
+# DVC cache
+.dvc/cache/
