@@ -70,3 +70,27 @@ stages:
       md5: 48125698a4f2f1087dcf2836d6153f56
       size: 1855076
       isexec: true
+  evaluate:
+    cmd: python src/evaluate.py model.pkl data/features
+    deps:
+    - path: data/features
+      hash: md5
+      md5: 74642e90419272839886d8e51f730b44.dir
+      size: 1556292
+      nfiles: 2
+    - path: model.pkl
+      hash: md5
+      md5: 48125698a4f2f1087dcf2836d6153f56
+      size: 1855076
+      isexec: true
+    - path: src/evaluate.py
+      hash: md5
+      md5: 125a241720fa69befdb419a3b75e5bfb
+      size: 3300
+      isexec: true
+    outs:
+    - path: eval
+      hash: md5
+      md5: 9fb74aa9ec9e0f37fd96b0e7a1997cec.dir
+      size: 1344573
+      nfiles: 8

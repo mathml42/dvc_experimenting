@@ -16,3 +16,4 @@ dvc_env/
 # DVC cache
 .dvc/cache/
 /model.pkl
+/eval
